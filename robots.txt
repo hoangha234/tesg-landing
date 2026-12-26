@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://hoangha234.github.io/tesg-landing/sitemap.xml
